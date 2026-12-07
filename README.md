@@ -1,6 +1,7 @@
 hi i'm chloe, a senior software engineer, tech educator and public speaker
 
-- 👀 I’m interested in ... software engineering and web development
+- i've worked within software engineer for almost 5 years, working across both frontend and backend
+- i'm a self taught software engineer who began coding 7 years ago and earned my initial role through the intensive code first girls software engineering degree
 - 🌱 I’m currently building ... the hair debrief
 - 📫 How to reach me ... chloeebubedike@yahoo.com
 
