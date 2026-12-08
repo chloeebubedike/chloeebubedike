@@ -7,7 +7,7 @@ hi i'm chloe, a senior software engineer, tech educator and public speaker
 
 - i'm currently working on the hair debrief, a platform to make sharing product recommendations amongst hairstyles that specialise in textured hair more accessible and easy
 
-technical skills:
+<block> technical skills: </block>
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next JS](https://img.shields.io/badge/Next-%23000.svg?style=for-the-badge&logo=next.js&logoColor=white)
 ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
