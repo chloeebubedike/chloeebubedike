@@ -5,7 +5,7 @@ hi i'm chloe, a senior software engineer, tech educator and public speaker
 - i have taught 8 week javascript and web development courses for cohorts of over 40+ people per course
 - i have had speaking and panel engagements sharing my tech experience and viewpoint with organisations such as Now Your Talking and Nottingham Trent University
 
-- i'm currently working on the hair debrief, a platform to make sharing product recommendations amongst hairstyles that specialise in textured hair more accessible and easy
+- i'm currently working on the hair debrief, a platform to make sharing product recommendations easy amongst hairstylists that specialise in textured hair 
 
 technical skills:
 <br>
